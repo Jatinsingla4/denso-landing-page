@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENSO Sense</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="canvas">
+
+    <!-- ================= 1. NAVBAR ================= -->
+    <header class="nav">
+      <div class="nav__inner">
+        <img class="nav__logo" src="assets/imgRectangle.png" alt="DENSO">
+        <img class="nav__menu" src="assets/imgGroup1.svg" alt="menu">
+      </div>
+    </header>
+
+    <!-- ================= 2. HERO ================= -->
+    <section class="hero">
+      <div class="hero__bg">
+        <div class="grad"></div>
+        <img src="assets/imgFrame1000003076.jpg" alt="">
+      </div>
+
+      <div class="hero__left">
+        <div class="hero__headgroup">
+          <div class="hero__kicker">Stop guessing. Start earning.</div>
+          <h1 class="hero__title">The Future of<br>Smarter Vehicle<br>Diagnosis<br>is Here</h1>
+        </div>
+        <div class="hero__list">
+          <div class="hero__li"><img src="assets/imgCharmTick.svg" alt=""><span>Real-time fault detection across 10,000+
+              vehicle models</span></div>
+          <div class="hero__li"><img src="assets/imgCharmTick.svg" alt=""><span>AI-powered diagnostics that reduce
+              repair time by up to 40%</span></div>
+          <div class="hero__li"><img src="assets/imgCharmTick.svg" alt=""><span>Get a free personalised demo — no
+              commitment required</span></div>
+        </div>
+      </div>
+
+      <form class="hero__form" id="demoForm" novalidate>
+        <div class="form__head">
+          <div class="form__title">Book a Demo</div>
+          <div class="form__sub">A DENSO expert will reach out within 24 hours to schedule your personalised
+            walkthrough.</div>
+        </div>
+        <div class="form__fields">
+          <div class="field">
+            <label for="f-name">Name*</label>
+            <input id="f-name" name="name" class="inp" type="text" placeholder="Your name" autocomplete="name">
+            <small class="err" data-for="f-name"></small>
+          </div>
+          <div class="field">
+            <label for="f-email">Work Email*</label>
+            <input id="f-email" name="email" class="inp" type="email" placeholder="Your work email"
+              autocomplete="email">
+            <small class="err" data-for="f-email"></small>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone No.</label>
+            <input id="f-phone" name="phone" class="inp" type="tel" placeholder="Where did you find us"
+              autocomplete="tel">
+          </div>
+
+          <!-- working "I'm not a robot" captcha (no image) -->
+          <div class="errwrap">
+            <div class="captcha" id="captcha" role="checkbox" aria-checked="false" tabindex="0">
+              <span class="cap-box" aria-hidden="true"></span>
+              <span class="lbl">I’m not a robot</span>
+              <span class="cap-brand" aria-hidden="true">
+                <span class="cap-brand__mark"></span>
+                <span class="cap-brand__name">reCAPTCHA</span>
+                <span class="cap-brand__links">Privacy · Terms</span>
+              </span>
+            </div>
+            <small class="err" data-for="captcha"></small>
+          </div>
+
+          <div class="errwrap">
+            <label class="policy" id="policy">
+              <input type="checkbox" id="f-agree" class="policy__cb" checked>
+              <span class="chk" aria-hidden="true"></span>
+              <p>By clicking the box, you agree to our <a href="#">Privacy Policy</a> and <a href="#">Terms of
+                  Service</a>.</p>
+            </label>
+            <small class="err" data-for="f-agree"></small>
+          </div>
+        </div>
+        <button class="btn-demo" type="submit">Book a Demo</button>
+        <div class="form__success" id="formSuccess" hidden>
+          <strong>Thank you!</strong> A DENSO expert will reach out within 24 hours to schedule your walkthrough.
+        </div>
+      </form>
+    </section>
+
+    <!-- ================= 3. REAL USE CASES ================= -->
+    <section class="usecases">
+      <h2 class="usecases__title">Real Use Cases</h2>
+      <div class="usecases__row">
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage3.png" preload="none" playsinline>
+              <source src="videos/use-case-1.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Multiple Systems. One Tool.</div>
+        </div>
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage4.png" preload="none" playsinline>
+              <source src="videos/use-case-2.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Pay Per Use</div>
+        </div>
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage5.png" preload="none" playsinline>
+              <source src="videos/use-case-3.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Expert-Level Diagnostics. Made Simple.</div>
+        </div>
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage6.png" preload="none" playsinline>
+              <source src="videos/use-case-4.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Diagnose Faster. Keep Trucks Moving.</div>
+        </div>
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage7.png" preload="none" playsinline>
+              <source src="videos/use-case-5.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Expert Diagnostics. Without the Learning Curve.</div>
+        </div>
+        <div class="uc-card">
+          <div class="uc-card__img">
+            <video class="uc-card__video" poster="assets/imgImage6.png" preload="none" playsinline>
+              <source src="videos/use-case-6.mp4" type="video/mp4">
+            </video>
+            <button class="uc-card__play" type="button" aria-label="Play video">
+              <img class="ell" src="assets/imgEllipse4.svg" alt=""><img class="tri"
+                src="assets/imgBoxiconsPlayFilled.svg" alt="">
+            </button>
+          </div>
+          <div class="uc-card__cap">Clear Reports. Faster Decisions.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. RTBS CARDS ================= -->
+    <section class="rtbs">
+      <div class="rtbs__scroll">
+        <!-- card 1 -->
+        <div class="rtbs-card">
+          <div class="rtbs-card__label" aria-hidden="true">&nbsp;</div>
+          <div class="rtbs-card__body">
+            <div class="rtbs-card__text">
+              <div class="rtbs-card__icon"><img src="assets/imgGroup30.svg" alt=""></div>
+              <div class="rtbs-card__textinner">
+                <div class="rtbs-card__heading">Reduce repeat<br>repairs and<br>maximize<br>uptime.</div>
+                <div class="rtbs-card__more">
+                  <div class="ln"></div>
+                  <button class="row" type="button"><span>Know More</span><img src="assets/imgGroup8.svg"
+                      alt=""></button>
+                </div>
+              </div>
+            </div>
+            <div class="rtbs-card__img"><img src="assets/imgMdkQEq1.png" alt=""></div>
+          </div>
+        </div>
+        <!-- card 2 -->
+        <div class="rtbs-card">
+          <div class="rtbs-card__label u">Flexible Affordability</div>
+          <div class="rtbs-card__body">
+            <div class="rtbs-card__text">
+              <div class="rtbs-card__icon"><img src="assets/imgGroup9.svg" alt=""></div>
+              <div class="rtbs-card__textinner">
+                <div class="rtbs-card__heading">Subscription options<br>designed for every<br>workshop size
+                  and<br>budget.</div>
+                <div class="rtbs-card__more">
+                  <div class="ln"></div>
+                  <button class="row" type="button"><span>Know More</span><img src="assets/imgGroup8.svg"
+                      alt=""></button>
+                </div>
+              </div>
+            </div>
+            <div class="rtbs-card__img"><img src="assets/image2.png" alt=""></div>
+          </div>
+        </div>
+        <!-- card 3 -->
+        <div class="rtbs-card">
+          <div class="rtbs-card__label">Always Connected</div>
+          <div class="rtbs-card__body">
+            <div class="rtbs-card__text">
+              <div class="rtbs-card__icon"><img src="assets/imgGroup10.svg" alt=""></div>
+              <div class="rtbs-card__textinner">
+                <div class="rtbs-card__heading">Cloud-based<br>diagnostics ensure<br>you’re equipped for<br>today and
+                  prepared<br>for tomorrow.</div>
+                <div class="rtbs-card__more">
+                  <div class="ln"></div>
+                  <button class="row" type="button"><span>Know More</span><img src="assets/imgGroup8.svg"
+                      alt=""></button>
+                </div>
+              </div>
+            </div>
+            <div class="rtbs-card__img"><img src="assets/image3.png" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. TESTIMONIALS ================= -->
+    <section class="testi">
+      <div class="testi__kicker">TESTIMONIALS</div>
+      <h2 class="testi__title">Don’t take our word for it.<br>Hear it from our Partners.</h2>
+      <div class="testi__row">
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" tabindex="0">
+          <div class="testi-card__inner">
+            <div class="testi-card__front"><img src="assets/imgRectangle10.png" alt=""></div>
+            <div class="testi-card__back">
+              <video class="testi-card__video" poster="assets/testi-poster.jpg" preload="none" playsinline>
+                <source src="videos/testimonial.mp4" type="video/mp4">
+              </video>
+              <button class="testi-card__play" type="button" aria-label="Play video"><img class="ell"
+                  src="assets/imgEllipse4.svg" alt=""><img class="tri" src="assets/imgBoxiconsPlayFilled.svg"
+                  alt=""></button>
+              <div class="testi-card__meta"><span class="nm">Mr.Arvindar Singh Gill</span><span class="rl">Proprietor,
+                  Gurunanak Diesel Service</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CTA BAND ================= -->
+    <section class="cta">
+      <div class="cta__inner">
+        <div class="cta__title">Lead the Diagnostic Revolution.<br>Transform today. Innovate tomorrow.</div>
+        <button class="cta__btn"><span>CONNECT WITH US</span><img src="assets/imgGroup.svg" alt=""></button>
+      </div>
+    </section>
+
+    <!-- ================= 7. FAQ ================= -->
+    <section class="faq">
+      <div class="faq__container">
+        <h2 class="faq__title">Frequently Asked Questions</h2>
+        <div class="faq__list">
+
+          <!-- Category: Purchase & Licensing -->
+          <div class="faq-cat">
+            <button class="faq-cat__head" type="button" aria-expanded="false">
+              <h3>Purchase &amp; Licensing</h3>
+              <span class="ic"><img src="assets/imgSvg.svg" alt=""></span>
+            </button>
+            <div class="faq-qs">
+              <div class="faq-qs__inner">
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>How can I purchase DENSO sense?</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>Through authorized DENSO distributors. To get distributor details, contact us with the subject
+                        line ‘Need distributor details for buying DENSO sense.’</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>What subscription plans are available?</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>We offer flexible plans starting from ₹799, based on your usage and business needs. Please
+                        refer to the Pricing section or contact us at +91-9319089225 for details.</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>Is there a trial version or demo before purchase?</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>Yes, we provide online demo sessions. For physical demos, visit your nearest authorized DENSO
+                        distributor. Contact us to book a demo: +91-9319089225.</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Installation & Setup -->
+          <div class="faq-cat">
+            <button class="faq-cat__head" type="button" aria-expanded="false">
+              <h3>Installation &amp; Setup</h3>
+              <span class="ic"><img src="assets/imgSvg.svg" alt=""></span>
+            </button>
+            <div class="faq-qs">
+              <div class="faq-qs__inner">
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>[Question to be provided]</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>[Answer to be provided]</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Diagnostics & Features -->
+          <div class="faq-cat">
+            <button class="faq-cat__head" type="button" aria-expanded="false">
+              <h3>Diagnostics &amp; Features</h3>
+              <span class="ic"><img src="assets/imgSvg.svg" alt=""></span>
+            </button>
+            <div class="faq-qs">
+              <div class="faq-qs__inner">
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>[Question to be provided]</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>[Answer to be provided]</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Updates & Connectivity -->
+          <div class="faq-cat">
+            <button class="faq-cat__head" type="button" aria-expanded="false">
+              <h3>Updates &amp; Connectivity</h3>
+              <span class="ic"><img src="assets/imgSvg.svg" alt=""></span>
+            </button>
+            <div class="faq-qs">
+              <div class="faq-qs__inner">
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>[Question to be provided]</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>[Answer to be provided]</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Training & Support -->
+          <div class="faq-cat">
+            <button class="faq-cat__head" type="button" aria-expanded="false">
+              <h3>Training &amp; Support</h3>
+              <span class="ic"><img src="assets/imgSvg.svg" alt=""></span>
+            </button>
+            <div class="faq-qs">
+              <div class="faq-qs__inner">
+                <div class="faq-q">
+                  <button class="faq-q__row" type="button" aria-expanded="false">
+                    <p>[Question to be provided]</p>
+                    <span class="chev"><img src="assets/imgSvg.svg" alt=""></span>
+                  </button>
+                  <div class="faq-q__answer">
+                    <div>
+                      <p>[Answer to be provided]</p>
+                    </div>
+                  </div>
+                  <div class="faq-q__line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. FOOTER ================= -->
+    <footer class="footer">
+      <div class="footer__truck"><img src="assets/img1801.png" alt=""></div>
+      <div class="footer__panel">
+        <div class="footer__inner">
+          <div class="footer__top">
+            <div class="footer__heading">
+              <span class="g">Sense The Future.</span>
+              <span class="w">Inspire The Now.</span>
+            </div>
+
+            <div class="footer__right">
+              <div class="footer__contact">
+                <div class="ttl">CONTACT US</div>
+                <div class="line phone">
+                  <img src="assets/imgGroup7.svg" alt="">
+                  <div class="col">
+                    <p>+91-098765432</p>
+                    <p>1800 5678 9002</p>
+                  </div>
+                </div>
+                <div class="line mail">
+                  <img src="assets/imgVector5.svg" alt="">
+                  <div class="col">
+                    <p>AP_DIIN_SENSESALES@APDENSO.CPM<br>(SALES)</p>
+                    <p>AP_DIIN_SENSESALES@APDENSO.CPM<br>(SUPPORT)</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="footer__social">
+                <span class="soc"><img class="circle" src="assets/imgVector3.svg" alt=""><img class="glyph"
+                    src="assets/imgGroup2.svg" alt="" style="width:13.5px;height:13.4px;"></span>
+                <span class="soc"><img class="full" src="assets/imgGroup3.svg" alt=""></span>
+                <span class="soc"><img class="circle" src="assets/imgVector3.svg" alt=""><img class="glyph"
+                    src="assets/imgGroup4.svg" alt="" style="width:17.7px;height:12.6px;"></span>
+                <span class="soc"><img class="full" src="assets/imgGroup5.svg" alt=""></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__line"></div>
+
+        <div class="footer__logostrip">
+          <span class="footer__tick"></span>
+          <div class="footer__senselogo"><img src="assets/imgGroup6.svg" alt="sense"></div>
+        </div>
+
+        <div class="footer__bar">
+          <span class="cp">COPYRIGHT DENSO SENSE</span>
+          <span class="yr">2025</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="app.js?v=3"></script>
+</body>
+
+</html>
